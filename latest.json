@@ -1,15 +1,29 @@
 {
-    "version":  "2.2.0",
+    "version":  "2.3.0",
     "date":  "2026-12-01",
-    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.2.0/P2S-Setup.exe",
-    "sha256":  "96e8f60f20003972119dcf8a6bd07da7178fed0c2cdd531c914b24d5772b8796",
-    "taille":  3241767,
+    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.3.0/P2S-Optimisation-Setup.exe",
+    "sha256":  "e7e0c9c5ca4c6041a012cd4b24bcab255ae6b5e0f6b510a2ab31bb5e8d9fb003",
+    "taille":  5121502,
     "notes":  [
-                  "Gestion à distance par l’équipe P2S, uniquement avec ton accord (Paramètres)",
-                  "Mises à jour automatiques, signées et vérifiées avant installation",
-                  "Lancement en un seul écran, plus fluide",
-                  "Interface adaptée à toutes les tailles d’écran"
+                  "Nouveau nom et nouveau logo : P2S Optimisation.",
+                  "Démarrage corrigé : une seule demande d’autorisation Windows, plus d’erreur 740 ni de petites fenêtres au lancement.",
+                  "Analyse du PC deux fois plus rapide, avec une vraie progression étape par étape.",
+                  "Six thèmes de couleur : Bleu, Rouge, Or, Vert, Violet et Argent.",
+                  "FPS Boost simplifié : le Mode Ultra s’adapte à ton PC, et tu peux mesurer avant et après.",
+                  "Ton profil Discord affiche « Joue à P2S Optimisation ».",
+                  "Paramètres : export du journal en un clic pour demander de l’aide."
               ],
     "mandatory":  false,
-    "sig":  "kBN1jx+YSsnQCqkRD2Bb3LPKU4J2H92dVkvEwDeAc/MQjjF4gyYl9wRLfxWUxmYZpiWBpjB8ZQ9xhuPixmx6r+1vdg3jCt1nwvGVH9Eo4k4hNzwpAYgur8tik+7I723jtiwzvEuCVOItmOZ2ZHe9vZH9F07L3SRwCny3uftkdflmEKA3ufsRQ3aY01mWyZATEiJIZh2UZEY7HM0cPp+tk18SwoMdoG9rJL1FJ0srmZYZHUPH+AbgXBa3ucmPdiHl2VOCKHC+g0+ptw7aiyR/dpLRAY/sTi+sgxZGVeQRND8qG+7C4rQX7iH4ZS2nHc/60TC1ygQFTmBCW6UW6jF7MTRxB1g5o7DECcHZz7+D2MIGIa9RZR32FdvbUpKMvr3ht5O7HgNCwxuCX8vgjr+hABsXy1KEwJxrqrvy2f2eQ3qjZEDAIvEYRH4Di8ABMjlFTV29E0q+76FjITE+6rITTPwBXb3Rau8p1Fb3g3riQBIKKLooAeoM/7ga0G1p9vRJ"
+    "seq":  1,
+    "stable":  {
+                   "version":  "2.2.0",
+                   "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.2.0/P2S-Setup.exe",
+                   "sha256":  "96e8f60f20003972119dcf8a6bd07da7178fed0c2cdd531c914b24d5772b8796",
+                   "taille":  3241767
+               },
+    "retire":  [
+
+               ],
+    "sig":  "WRyLRhSSaCfoUNddsyRoRS2YTZngznpfOy69bdLo9MexLOFHq32ZxwOD7+a9360d/ISG9sgSTsTFQSdf0SLJDFugGyjeiGtbWq8bcpdS2LGC2gJwN5zvOCoqVCfNp/x/q5u6LJvug3SkBWC2V3YmCTfL7vc6pSJCmB09paDf1QSGDtbN5u5N1gdVwe9fT68nYsaAEBemWxnpLE5EcIquykj0VKs92d0bYnQn8pRWGqWXOVJOPmJWvLCOacEYR8zFiKNxLZtaGeDP+sxO+atE/ijAlLa/TKD8xKjZtfhY/wkchdLrEBZe2Gg/TmRuaHsNmx6+DIGRh/KU/icP5B/udlSMwoO9WaI/zBZkA1NG1Mp/ZV3IBTWu0G1Z3+b6h5ymK6Q7VDd02WipFbYX1GlAAGDF38B9Q/Z9FghDZe2clQEmL2aKePBy8S0D+6mT05zWVlMGrNADQb6o8hyIcNyBglA7hyhzpMohoQxjzTZwpnE+diYisghM5LuUoH+79x3G",
+    "sig2":  "HwpypxhRCRDOShOv8GjfB/S0ihEzxMiafSs6L4b1449+p1obn4m67Hl1pBQ1wxY6ZquGik7a7UDzhP+o1Gj3+bGYMlv8fnGaoLtKKBi1O3BUMZAdmNaLIJEN/ph1ttwlQFariSRgQj3V61UbqeEFtQLddtKgNLsVuJgceOYEk69aj33gbVPoIbuU8f4XU+2Ebhwn9bEEBZDg7R1w2ruQJ/I8ikXtyRG8X9RUjVdYgCmoG9/MnwJ0NpVr7EF/WYUdmmVrEQJey/f3WcXOPlEJBTpMH2j+tCoVEDlKVSRgsRjmlkCwEhj+shNTripyd84WssY29CkPBgdJiUyVRP9t0UYymT69v9qQMpgKUmTBsquHHbf4ByQs/CB6F/OjHssFy0W2RJmzob3XwcWkS2uu2USZd1MnmLhCf7U38XG65apMBaMegoJzDDxC3rfqkJhCCVhBZMKIFnmYeRL2wqeDr97X33r7FAKLOaFRZkzbuIFmil9mEujBUzWpVYXzXxpZ"
 }
