@@ -14,16 +14,22 @@
                   "Paramètres : export du journal en un clic pour demander de l’aide."
               ],
     "mandatory":  false,
-    "seq":  1,
+    "seq":  2,
     "stable":  {
-                   "version":  "2.2.0",
-                   "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.2.0/P2S-Setup.exe",
-                   "sha256":  "96e8f60f20003972119dcf8a6bd07da7178fed0c2cdd531c914b24d5772b8796",
-                   "taille":  3241767
+                   "version":  "2.3.0",
+                   "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.3.0/P2S-Optimisation-Setup.exe",
+                   "sha256":  "e7e0c9c5ca4c6041a012cd4b24bcab255ae6b5e0f6b510a2ab31bb5e8d9fb003",
+                   "taille":  5121502
                },
     "retire":  [
-
+                   "2.2.0"
                ],
     "sig":  "WRyLRhSSaCfoUNddsyRoRS2YTZngznpfOy69bdLo9MexLOFHq32ZxwOD7+a9360d/ISG9sgSTsTFQSdf0SLJDFugGyjeiGtbWq8bcpdS2LGC2gJwN5zvOCoqVCfNp/x/q5u6LJvug3SkBWC2V3YmCTfL7vc6pSJCmB09paDf1QSGDtbN5u5N1gdVwe9fT68nYsaAEBemWxnpLE5EcIquykj0VKs92d0bYnQn8pRWGqWXOVJOPmJWvLCOacEYR8zFiKNxLZtaGeDP+sxO+atE/ijAlLa/TKD8xKjZtfhY/wkchdLrEBZe2Gg/TmRuaHsNmx6+DIGRh/KU/icP5B/udlSMwoO9WaI/zBZkA1NG1Mp/ZV3IBTWu0G1Z3+b6h5ymK6Q7VDd02WipFbYX1GlAAGDF38B9Q/Z9FghDZe2clQEmL2aKePBy8S0D+6mT05zWVlMGrNADQb6o8hyIcNyBglA7hyhzpMohoQxjzTZwpnE+diYisghM5LuUoH+79x3G",
-    "sig2":  "HwpypxhRCRDOShOv8GjfB/S0ihEzxMiafSs6L4b1449+p1obn4m67Hl1pBQ1wxY6ZquGik7a7UDzhP+o1Gj3+bGYMlv8fnGaoLtKKBi1O3BUMZAdmNaLIJEN/ph1ttwlQFariSRgQj3V61UbqeEFtQLddtKgNLsVuJgceOYEk69aj33gbVPoIbuU8f4XU+2Ebhwn9bEEBZDg7R1w2ruQJ/I8ikXtyRG8X9RUjVdYgCmoG9/MnwJ0NpVr7EF/WYUdmmVrEQJey/f3WcXOPlEJBTpMH2j+tCoVEDlKVSRgsRjmlkCwEhj+shNTripyd84WssY29CkPBgdJiUyVRP9t0UYymT69v9qQMpgKUmTBsquHHbf4ByQs/CB6F/OjHssFy0W2RJmzob3XwcWkS2uu2USZd1MnmLhCf7U38XG65apMBaMegoJzDDxC3rfqkJhCCVhBZMKIFnmYeRL2wqeDr97X33r7FAKLOaFRZkzbuIFmil9mEujBUzWpVYXzXxpZ"
+    "sig2":  "C7De0NYKcBjD2IoIVZrmE7as7iLWBDq2nf7ZPdnm8YSfLkhjM3KeBAG8YzC/uQdCeAVrX03v1DQQ2uUTmL9Mx8OwRGIu6m4O1ixsKIna98jcl8lYegEAY9WGnmJY9EH4K27szTAMki7glhM5ump4DABTyalR9DvIvSOB1TI2j0dn44bohjyKfsHNGtGh47kfL23UA6vcHtYl/fsVK4ZpZLsTTqbrAD2Abz9JGOhpGRmVJG4MiPxv2EtlBsW9LJxy//M2x7UaFXs6NxgzKPAz+ZksWkSi5vTCzZ8da5EgBSU068yRfqn/ls831D+8FBH8Mp/t680aTcsXWsWqo45kxBZ0q8K9EOeadcYRJKE2SshswI4R/Gc+vS9gQv/FxxA1oQuM6977vHtkGUwJtvQxwS5mAIf2HF561zmgyfmcoX75cuSPKmVzs75egSP39ilcA3O4L2erdEOFRGAr/4CnDD08V62tyxm2j7xwTAasM2hxpBhRB9Qwu3IlfawuJvx2",
+    "maintenance":  {
+                        "on":  false,
+                        "message":  "",
+                        "depuis":  "",
+                        "sig":  "O9Yz2j2HfhM/mryIcB15Kv77hR1bOuR7p25twh3bMmkcFK1h+a2wi+ZKqd+yIE+HPc4GjtRSDYLMEI7WgfuAvpN+LNKv7gCIXdcPQw1zgMK9SUm82yF7NGYFi14agXFZkca1zKT96KAh6YCyQTbQ6z9X1hyVy4J2YOh3/ABlUeTLOYsiB+p0qj2n0QE7HW0BKCbU/efzfEM2MjpTtkRZe3Y9FyFjtccG8EkV+AJSynrrQhqYYljB18gfkhwr7Ar09Xms/FnVElgOGF54CEfSh4//jWyU0TAgRVJvtEEHU8lxJd8tyMjXSTNRKPMJs0vehNQwJuUjTTQQuFqnrLQPDdmTe/MxQQG6hKPo6Xo4sL2KedimV17UD2WgdV+nL2MhDC9lNLOyAEPksgRxyidU9Jl0EFJh/HlIhkMtdRyzYs2wPDWfyLXafW+morvhVCWHM5ihgnaaK3CHzYvHOkQuieH8/OYD6KPGk4zmbHpDfn6Skslmeeg0hnxQztGX19Yv"
+                    }
 }
