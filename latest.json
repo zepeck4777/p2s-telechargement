@@ -10,7 +10,7 @@
                   "Les anciens installateurs téléchargés sont supprimés après chaque mise à jour."
               ],
     "mandatory":  true,
-    "seq":  7,
+    "seq":  8,
     "stable":  {
                    "version":  "2.4.0",
                    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.4.0/P2S-Optimisation-Setup.exe",
@@ -22,11 +22,11 @@
                    "2.3.0"
                ],
     "sig":  "pkH57HzZR8nlxhszOLxZNOP0ugKTWnZ/RELGYJAmwp1aEGV0ck72E3k6L/3+gAH7ED6K33No9HdyDqexwj/BwOqArz+PQOXv4anLdvkqtP9PJXv9WKH1BpGGiRNLT+13ZCYa/BmycuYGiAApOBtsz3Pb6nW0zNcMfDaEnTEV1WCEvmJlBSbz/6VXELga2zlkdFrLa2c5Us37VsJvwPvxGSlecir5CLa/nLBSuaNbBnWCrYAHetkngpLhfo1D0vQbrCxAiyMn5C6VrrE8aaLixaqMLvk4PshPIfLYCwNmk6ySouVLYOw1+oAVEU+YgfmCYH0MzvIE0fqe4Srn28IDHdfZD1xDuovCt+lzY2RUVHchI4ecR16nhzGZ/K9nCbfl8Gsg3Vbn6cidXZWntW/vn6Z+F+NM3XtUOhqt5rGPpPAFu+14jIA+OtK2NDYulBgGG4/Dm6qEiJXNnPk7uGLD9Sryyf5Lkos7PQT99cW3McQ+A9FHodfe9jqIGygeJFxw",
-    "sig2":  "Owbs6jPRwVHuhCj91evnE2AeCK4NBp1qYrUoNTuqWYc/ykYYdpdcAE39XvZUzS4fuf4pj2MSPH8lXwq77axKO6lvyvgWgdiOkhSlhIiNct6TEnCITWrccHV9nnhdmwFeiMpRqCTQvEuqZ9dlCZCIbLsNHQ9+fJe4PLk7GpDIj58gemnE0g5QWkS9KcqZKkqgYcLxSwDm/Onxh9S4csu50Lqat8MFC9gf94Wb5OL7LxyLQZDGs8d+/Den7cQrAgs72rw8nUR2Fxfd4TGNO7/uHPdbdbcc2piZ5XKxXilonwR/Qcwja9rixKZgQUdMaaJB9hIn3jS4Z1MEZ1s74ZcCkbCms5F6mGt46dQtG9R0d0KEV/BK6L5jquqgotB0nioHO3TeA8U4Kj/DFMQsg4wEmM422jXQq0fV2pSc5jQZaPG0HTaiGR9xnJFt9OtHzEpvkmQZQvjlgo4eqUHEYzwE143CQz9HQmQkiusr9xn8vpqO4ioWccezi/Tq/BSrLI1I",
+    "sig2":  "SyAucRPOZSDFH76l3ZEPrykqiHBI/Xy+ARfLBbP728WLQ8kiQOnwp5fbW6Vy+OkI/3jZt/l1CnV2dZtYlhheXvmyVN71oEezDbAfkCGdfg7TeuK4j/50nfD6gon1PLtwydWX70lvwrzEzWEfqCJhQ7FjWeLK/8p7VlOA2koaF1kNm6DaVMINaWpVUm6WvRodDM+K/FPAjh48zC8e65m2Rx4DGzrFrDWAn6WDs2SVDRgZ5JZvAiJ5vzcF6fv5b23koT9w46g/A2dhnbrXv6IQO76ZRgtVJp5hAEINzZ+trIfIV9HSNIrExz2cHfi9X+C/13HVBD1EFQ/10vNfIzYxxAwmCmZFn/8iquBQFwSOb+zwp/Yns7qDgBdb5T3fjxdsVu7nUfvwfdQjtiQ31rHIqqJEGXcU5/hFCyt5BPQ8ZTLUEo/ckd8+MXb5HHFd3bu4rdNLdaJ5TOVullS0UVbkh/ouAhs1+lQKvV2LgXQ/BERP0zG1jW4iYjNc3673FwxZ",
     "maintenance":  {
-                        "on":  true,
-                        "message":  "MAINTENANCE",
-                        "depuis":  "2026-12-01T16:14:45",
-                        "sig":  "lb1SfIk762Y7srzcTKxhqWJBPyqWz9QW84BkxfnBqUPlWmJMloMYqHDYGO7B7JH9JnVZqURJz7HNGqCr5DGR14LozQDY15zENWrGmHxfLVjEZLXsWuhxHelg7XWqY2kxoL8EQY3QMXd+GaHEtQng42hh+Zs6w+bv3QbOaVaGPomCD5nmWxn/Xu08gE8mZWHiKnai0F5roKmU9IKIhUPLjolrlsd5qBmrLw+pTIZafjL56wyz8pL5RUZB9SCtql4r7jFWifWOrhYHykFtQVwvrrr7YhJa/cKfnLAh4SXMnZqhx0g+YKEbds5Mcs6YM72rJGPgh++ntJtmV2QaOVYFWLKRaLBXmi/Qh5igXBl0/BWkSMpsMKb3DJYPxzC7XQ7ivG8JRhLjOgd5Q5fOsIUdI2iNiKQGZHXKGakX7EKYWvhd4423UtFSEdfUhMe9CZbIDN5mEE0GiJxRKavi0ARQ/Mk7TcVeFMcSv31hmIVWDQkiSSQuqVn6MVO3QaX3uoCd"
+                        "on":  false,
+                        "message":  "",
+                        "depuis":  "",
+                        "sig":  "IjVLL4bh555TwLW8Fq3NjYQtAdJ2d4js2zw37n5G6+H/3jDxafBzynC9bltXlw3F+u7MUL5JVJyWlUwkZugjLBey9BHchsw3InCC963RCZ7DppWXkYBb+hnt64mxgpn9tQzf0pElbbTHRlhte28RmJeKD1XlOuw+qeYF8s9f6yiZ56resZ8i70Cg1/n+zawmgVOshAsiVRXdqUx8DLZDTVx+6tUXWbdjl2gohjnEjBK8vxujtkbr/aYASqsU7ZKr9MODZi46J1tpPoCQFPxHMDMqAEHEk+8+qEG30SQT8vYmnxNucYScZYuPf6Y1zeGnYNBxa0PifucyK9EvOwLY/40KAxrA9UI9WcHD1dtckbcHDs1wsdx2OS5siP/5PWGWAbIZL3ujL5z/DM3Bk/f6lrvm8BlSSv+Hc/sWHTzWR4NydVbEI3XM6jpRqNLIYCo7onVX3HLCuB2dkNwgfLo7QrGUN7MXeksMVG4QxpQk3yjEeAsdXvr1LkHloQSlmtnj"
                     }
 }
