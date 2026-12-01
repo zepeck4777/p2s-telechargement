@@ -1,32 +1,30 @@
 {
-    "version":  "2.5.0",
+    "version":  "2.5.1",
     "date":  "2026-12-01",
-    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.5.0/P2S-Optimisation-Setup.exe",
-    "sha256":  "692358eb4515090d0e0c81c48e395998f8a0c9f9ca3301e54a63ebe78cc72231",
-    "taille":  5128312,
+    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.5.1/P2S-Optimisation-Setup.exe",
+    "sha256":  "a2a354398d99e5eebf4efb84df24bbe6c65eb9de242cc6024b0cce4c87ccc69a",
+    "taille":  5127920,
     "notes":  [
-                  "Maintenance et nouvelles versions reçues en quelques secondes au lieu de 2 minutes.",
-                  "Score plus fiable sur tous les PC : il ne dépend plus des programmes ouverts pendant l’analyse, et un réglage absent de ton PC ne te fait plus perdre de points.",
-                  "Corrections du diagnostic : plus de faux « périphérique en erreur », et P2S ne te conseille plus de fermer un composant de Windows."
+                  "Menu simplifié : l’onglet Espace 47 est retiré."
               ],
     "mandatory":  true,
-    "seq":  11,
+    "seq":  12,
     "stable":  {
-                   "version":  "2.4.0",
-                   "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.4.0/P2S-Optimisation-Setup.exe",
-                   "sha256":  "9ce91b6930158d0e89990960a5bfc4a7e1a0eb99021244332933d3db73de9dff",
-                   "taille":  5125220
+                   "version":  "2.5.0",
+                   "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.5.0/P2S-Optimisation-Setup.exe",
+                   "sha256":  "692358eb4515090d0e0c81c48e395998f8a0c9f9ca3301e54a63ebe78cc72231",
+                   "taille":  5128312
                },
     "retire":  [
                    "2.2.0",
                    "2.3.0"
                ],
-    "sig":  "ivUjHoBJD0z7Mm/ifpqXU52YvPf1iJpr9OyV+ZhJ1O53anSF744oGqzJbTS1oHVwtVR9WrwZk1xfDPGhbAPjjBcepws/YAaM4E5mX8oTVe2NbtpiA9zGM7YUzChBq90yik+q/l9pwu3yRQipvktV/L/UVcf1f01O9pXozU4wwemzREva71C63pxzNMzLfZvnYO52AKq9wKlo9Q9jA37/vDYDoVnTfyG3huwYEgvTZ8Ua47+WlQKt34C/4Qq8ioka5wFe8BtApIGF43xX5EbQYfsG4gXmObYg4eu7znKuIWoEi9uy2EiVU3xS7WBdAqovcIxJ3U7UiOgPivpuK9ceS/ZPb031Iovu/RaG0fSxnAfBweGznKGIfTilSgfdIDUPEKlAG0qIAo73FqLx80+v1BD4BwM0dlEH39+606a1V2WG1oIdwyxe8CYJCd0knH3hPupZYR68OAdOQilquIDdqo/vrKv0tq287XdK//JbXVBGWP649494f4LcG+wVj3Zx",
-    "sig2":  "JqtCA5UBTEQqLaAWQQjEaqy7r5VnIRBIEt/Z1DDKcPQKn+u2MYh3aLovUOuDVavC6o6hzdd4pcsZ8e+FTMDEjTEC1w1UlDb/zUTfdLMb2v/zctxmp01yA3+a/pZ476pmsqbuTtWh13fSNWmm44mUXPmWR7XNPeeuDCRItne2F+MsC4akonrMoUpBJMUcNtGG0bqYygkiHWu/faZYZwPJMwbBuWaFivbCEO/ViYKcAaNyixsSR17al3p/fhWgGemLB8smwYqxh0wBK3CzxZ5OCUVNQpWl5GBqsSliE/vAAQiDg/IiYArvcHxqBTog31mNnmCyh0QW/Bqrdmipxwg/CG5n1+6Vd1ECx1fLvqg5GEDJxlKjP5SfrZm3S5huMx5hbxViEdaxrcNvpahFOGTJ0LGBYBY+JGucZjt+0lVhdhVkZs0XSIFqSeJ8wE08WAbqSZEVPmwuYfwB6t4LlMglRf6PFtEisBmwpS/LWIPThQ3BAcjKHDqDY17NkY3i3TF4",
+    "sig":  "HslFcFnJ59wnCN7RZqOGbdhPxYeOVlwb9eUKY/hWHh7K9wzJ3WTOi2JMrdEADDTElISJCnqVIbr8id9lFXyk2j1g6PLCMGQAdSE5AF1usptTAcJXAcO8z9Sz0EWq+6LL1v+zzllDSeFfAaNSFxrkPfyfJIjfA8xT7/sazvDjEnDNIotPCme/z67+x9trYq8MQXxGRXCubJSDjGoP5ozMtLvYYjr7FRVCY1GH/Iq/TgkmvxwiCOt2qO/CCpzfL1ExT1Fy6uthKmUgKUBtV4c7tCvqIC74gzvtknoi1sxPZZp1sWdKsluGPfvOOvDz+ftdkVxzXAZZA3yuDR3d3PVm8BHAD5gsPOtdXYUIOevxmBIMK77ROGIhLppEjYjX4/xzZeaUA0On5i9V0hU+yW4BDVNqO+0IFrStdGakHj3ZEEUcAMUmdTx+I+12D+W8cpd5/kR5A7C2PPAL4oKIiVYtzuMGBURWdIP0mN5ih+4NIeyWR4UryOxxtOuiaGUCo7j2",
+    "sig2":  "ObEatTc+CFRiagilQo8luzJ2HpiFDCNdmYNVRkjW4x49ZtaSYS96CXjxAHYusfGZS3R1stqoLU/85xc08Sps8F3j/CWVPHVchqbdFWFOcCxpXSXFB+ZfVMAKJmijgCF/P/yZwRiQoLr9BO469iTyQw5hWDlervwQVVqjO21c4NJVyFdD+EwfvzDsrZCkJNiEDPgHPnaokfeB8Bxg+37PPaOxs5EwX8WOSiccMqpDtxTfPqFtpaZS5ffkFezHXNg7KqiKPsDOTwKPAHYbdsqnrMi0pvVfgHZ714QrknlnlKzjwNnbieevddYYskJ8nw7tWE3l2Kh4UFBNRW4GAcF1WmwyqDUXR+lkbOVTHeSkPFqxLbl5UDDA+aSnCjl0vew8ZAtqdCR/zEuUA4r3hoA7YQsKQnSKLR0TreduVBMUk3zZq6q22+StWag4X6nI6MvNASmiqQRlAWDOTb2Mj7uMXZ4gZuJboYROtSfp4n5UtkOq5IqC1dOhzNsimJrT6kWl",
     "maintenance":  {
                         "on":  false,
                         "message":  "",
                         "depuis":  "",
-                        "sig":  "TwlLtUZsL3Uzja7FGXeMnLQma2zqBJ3T/Sx0rC7ZOrp+p/iA3IEWl14I3rtEQ1LapgOk8ENAw4sT38MrCm+5xRxRe2mquq4I6ucCuL50iw3NWPGPZ6C6PuFMp1yD2tow6BiSBjThAWC0ufgq3dzrziOGoaNUaus8qYylLnofjrvJ9DgqTDkm5Irbud4T+Oi0QolzuG/GnzYftlnbmmNaMduU15SpUwY9qLE3e0P/CfDs26uCawAcROpKPDvHJzycmLOxGtEDtUcVKaQWSI0r76OPm/g+Uq+xu07OJNpD1iwhWgOZozOkp7thrUZvnlOmcNtF+NDD77zbVAXuyv8ZIid+r3vIrmmQXNqiS0WFGXE5QZVw4l4FG9UxCg6dmZ/K8240Ds1F5HgNwEgcUVo3YizzCHOCXwYS9VL2potHe29NYb53gQg8+bTwJLIq0HlERjhz4ksDyz+apEvji66jonTwUzbdqWuXWHhD0vUwaAUbMaRvIc3C76a+bDM1gZAO"
+                        "sig":  "LY8mj4ELUMowUTiNV2a5t6xaTKDnHPb6fQsK8vFhlPqPM5OYNH7Ey6X9dTQb/s48VDO8q+ys+1OuJrRNPmuJ+mWUr45auFCuxMvpAgR9eUTmG7RVJTg8avfNsuKOrhoMizCKEKEBK0ZfrXdXzYFqWdPCj4s7mn5c/6Ml3AMgy21/9FpKh3NJiFSBMYE3u+0szcJFn1igePs9G6bsAJkQ+ifaTh7Us6HF+Ddo28K/QMLsfo465sGY8dPIyuEQ+0kSPCibLNfcWfQ2m23qYHEFDcHbCrvKIW/pwoJwKC46WkLeBUFS9G5BwP1uWuYedf5pehRFdN3E7T7LHpdwNL4Rs64oLiu65TwNc1iTZhpG0GiKb/jeWlZIasPKdO8/fXBjCRSLQor29af5pcuvJeN2rbqWoBPGlj7Aa/iEW+Alm0OEctoNxx8fFoq2JuE7Cy/Q/Ipc9LERRtz00Re8I4PiVnU4wFZ6EQm7d3Yh99URZl03JCgAFEwBan7Kgoa8pCXD"
                     }
 }
