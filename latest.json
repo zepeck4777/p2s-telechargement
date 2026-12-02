@@ -8,7 +8,7 @@
                   "Menu simplifié : l’onglet Espace 47 est retiré."
               ],
     "mandatory":  true,
-    "seq":  18,
+    "seq":  19,
     "stable":  {
                    "version":  "2.4.0",
                    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.4.0/P2S-Optimisation-Setup.exe",
@@ -21,11 +21,11 @@
                    "2.5.0"
                ],
     "sig":  "HslFcFnJ59wnCN7RZqOGbdhPxYeOVlwb9eUKY/hWHh7K9wzJ3WTOi2JMrdEADDTElISJCnqVIbr8id9lFXyk2j1g6PLCMGQAdSE5AF1usptTAcJXAcO8z9Sz0EWq+6LL1v+zzllDSeFfAaNSFxrkPfyfJIjfA8xT7/sazvDjEnDNIotPCme/z67+x9trYq8MQXxGRXCubJSDjGoP5ozMtLvYYjr7FRVCY1GH/Iq/TgkmvxwiCOt2qO/CCpzfL1ExT1Fy6uthKmUgKUBtV4c7tCvqIC74gzvtknoi1sxPZZp1sWdKsluGPfvOOvDz+ftdkVxzXAZZA3yuDR3d3PVm8BHAD5gsPOtdXYUIOevxmBIMK77ROGIhLppEjYjX4/xzZeaUA0On5i9V0hU+yW4BDVNqO+0IFrStdGakHj3ZEEUcAMUmdTx+I+12D+W8cpd5/kR5A7C2PPAL4oKIiVYtzuMGBURWdIP0mN5ih+4NIeyWR4UryOxxtOuiaGUCo7j2",
-    "sig2":  "sGdflnUECDTouEWJhEFF89Nhe2l2l626bbXXpZhEh9Zow9tQHVMnLtunRR+jixX/QATwp05/5YUI/uiFIn+LST+sHqYBILEJrCatz+lEIzXEzRQw2JkJU86CpVqfYEU8j95wY+otqmqE+EBPK+x8w3ZUJlpD6+oAlcgVXLuwj6zKtT6ZF65sdEk2Gl54Lv0ULoR9ORmvst1x83j9clfwAC5X38D7sKSA8jXBq1t0evWmeE0r9io/ph5yd4KtqduneIPQFkyzh6pwKVfFRqBDs3df5CTgMVHaEFb3h7kXB03dBAVHRFAOxZ1yweLpIP21iCqQ/Pu6Zy936TQ3OT6kB+OJ/iK7JY8MqvZ29uXDjVic963rlXUapvEuXI3+Q4VwwnbhbfRhmFwhNCCfFC41dTMHCJsTVDiucavJm5eGVlz4UvR0ooqiIFv+o9Ks2Y6LOuqH3B3+3zFpP5sjoNtB/YcBvaMXEDx2yB9AJxtE23xMUvwLqWuh53fIqbrBESff",
+    "sig2":  "g+qU+Yn54YHfDRIuUzQZo+Y9VOil3J6OPIAopqBNcAWxWz6iIhKbt2e+HyvbHFug90QJZ2TO085D23KkxWe344UReJ4Gm1YnJ9p2i1fD/uPjOhn1QR0iFHyznYAZY03XiZVzfhlJN8OTgcOP+CR1Me62rDKQlBOWB6iePsvkJkIekR3A0rz2mCVyV/50w5037I2f/zApmgUCXuXBeC5osMppA1qsw0Qja9v3mz0+xcCbMhjg0wpFBP6PL6dstUPOppFsaXqjxyb/Hj/fO3tF5HH41C+QRHNO0PialJceevIDCB0X/k1ILEYik8u/duMwn37RiGo5b/0a1ruZBLca16zBPFIClQPvdCk/lu0BbHQXI8cvG48KaBagvkA3egR9/RFC9GfozpNgq9Afi+cBhKx/S3qf9LUmyie53T5xX4Nqno69CKcIrUwLm5gD4JomA4Q8EsDPiLZbEtrQkDmq6bcqV1eWG8lqNeMEDR/rz7VMPxs0fYyaxKPoelTdmt63",
     "maintenance":  {
-                        "on":  true,
+                        "on":  false,
                         "message":  "",
-                        "depuis":  "2026-12-02T18:33:35",
-                        "sig":  "mbU3GF7DMiljOpzfLcRJFhJ42/yAbDplFj3APh77I/MoSVkgxw1TRfkZFMAPOwoZJkBWy7zJf1LQY46veAn4zQaEGXLmDDI6glPE/Ntu6KSRkefo9HpEa5lY3W2TaRaN1eocH9pZ/YQluTgSLhmeyHXbcCxqGub3K7c8N7KdPXhHzFUxXFQLaAr+SXIsXiRFR1J5BYaCTjAtNKZIcDwi94+eahwDUrf+jXXtDMlsvZHK5pitF2LQdrroqq/KC/9jgJD+/NQWD9XGs9hhEcNNTXNC+FsGsqcsJDZD+1M9aohaMAxlMMahLNXYQQGtM5nrCsz7o4/DuB4Bsc2i72QFenupSibPx5Jndi51j6VBziM/oUuI01nKfHJyDEVv7P7SNxVdURXWAN13edAiyJupHSaih+pHrUdBL7Ie/XjdFpzRz4NYPMKMcLm8ro7ay69Xc5OCsek1P5ijg3pB37Xtpiv6X2rC9Tx7X+lweDu94iM4Gsm+1+ECLsFz+g6686Ir"
+                        "depuis":  "",
+                        "sig":  "MS2f03YinzRRCgoDTUW/7rzEe9HhB2rlMhhSiYnegf1DYy7wDyV25Yij69qHkkpCuJDxVR4mYNVJcT8EemzvPqIkS+RmGOmAVCTtsSE521F3XgEohZsQDX2UdI4K6Zi9LcCN/KfvkzXCzpb+WLZokwR9sJzU4JkquGEmn5WRzkkVoXgSQljCodSOsKfU2Zp9c85u8BcD8COZdngwhZ9q9Q7JFO1YNX5D1vO4Z5MdQcYPN/s3Uu6gI8zDS4OS1XzQ7mLCUfYLJylxszGOXWeSCmhK6UjuRx1NMy/Kr/M6jen1Ww39R/A58rsmdB8tWiHBWNiVZ7osRVEmYl+4OIpLfdyFbr2oaQfP0c6zYYIuuPCjOSpoxqtWelruombm+hJmDEn3ABhB7LLwwehf42FDHBTVgD66W5Agdviy/IdhtaMPWTVBpFcB5W6jRALP4hfwA8R1cRmqDR2wJ6ZRX3GJw5l9WESvYiHuxOxKBSqyaFfi5PcgvxeGrvUlvPro6USP"
                     }
 }
