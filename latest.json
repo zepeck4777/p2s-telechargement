@@ -1,50 +1,34 @@
 {
-    "version":  "2.5.2",
+    "version":  "2.5.3",
     "date":  "2026-12-04",
-    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.5.2/P2S-Optimisation-Setup.exe",
-    "sha256":  "a85730764ca62fa600374b12329b7d6e4cdfa3ab1023f74dc5b73486af63dfc1",
-    "taille":  5490363,
+    "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.5.3/P2S-Optimisation-Setup.exe",
+    "sha256":  "73b1db98083f20cdc1f5982caaf47e72818528a1c682a3d7790fb654c30c28f9",
+    "taille":  5492939,
     "notes":  [
-                  "Interface beaucoup plus fluide : plus de gel quand P2S met à jour ses données, pages préparées à l’avance (plus de saccade à la première ouverture).",
-                  "L’écran de lancement montre l’analyse réelle de ton PC (pourcentage et étape en direct), jusqu’à la fin de l’analyse.",
-                  "Les animations de P2S restent actives même après l’optimisation des effets visuels de Windows (pour moins d’effets : mode léger).",
-                  "Score P2S plus juste : il ne compte que ce que P2S peut régler sur ton PC. Le matériel reste expliqué dans le diagnostic.",
-                  "« Booster mon PC » optimise automatiquement tout ce qui peut l’être : ton score arrive à 100.",
-                  "Un réglage refusé par Windows ne fait plus baisser le score après « Booster mon PC ».",
-                  "Le score reste juste d’un lancement à l’autre, et l’écran réglé à sa fréquence maximale compte tout de suite.",
-                  "Les notifications d’optimisation sont traduites en anglais et en espagnol.",
-                  "Analyse : les points que P2S ne peut pas régler (matériel) sont marqués « Hors score ».",
-                  "Optimiser n’affiche que les réglages que ton PC peut appliquer.",
-                  "Tant que ton PC peut être mieux optimisé, P2S te le propose à l’ouverture.",
-                  "L’Accueil montre comment P2S s’est adapté à ton PC.",
-                  "Sur PC portable, les réglages qui consomment plus sont signalés.",
-                  "Nouveau : convertisseur de sensibilité entre jeux (Utilitaires).",
-                  "Nouveau : compteur de FPS en jeu (FPS Boost), avec FPS moyens et 1 % bas.",
-                  "Nouveau : viseur affiché par-dessus ton jeu (FPS Boost).",
-                  "Compteur de FPS : chaque mesure est comparée à la précédente du même jeu (avant / après).",
-                  "Un réglage refusé par Windows sur ton PC n’est plus affiché ; P2S le retente seul une semaine plus tard.",
-                  "Seuls les réglages utiles à ton PC et à ta version de Windows sont proposés (jeux installés, Windows 10 ou 11).",
-                  "Pour compter les PC optimisés, P2S envoie une seule fois, à ta première optimisation, un identifiant tiré au hasard (aucune donnée de ton PC)."
+                  "Test de latence : le cadre devient toujours bleu, quel que soit le thème choisi.",
+                  "Viseur personnalisable : 6 formes (croix, point, cercle, T…), n’importe quelle couleur, taille, épaisseur, écart et contour au choix, avec aperçu en direct.",
+                  "Nettoyage beaucoup plus rapide : même des dizaines de Go sont vidés en quelques secondes.",
+                  "Nettoyage : seul ce qui est vraiment supprimé est compté, et P2S te dit si des fichiers restent bloqués par une appli ouverte."
               ],
     "mandatory":  true,
-    "seq":  26,
+    "seq":  27,
     "stable":  {
-                   "version":  "2.5.1",
-                   "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.5.1/P2S-Optimisation-Setup.exe",
-                   "sha256":  "a2a354398d99e5eebf4efb84df24bbe6c65eb9de242cc6024b0cce4c87ccc69a",
-                   "taille":  5127920
+                   "version":  "2.5.2",
+                   "url":  "https://github.com/zepeck4777/p2s-telechargement/releases/download/v2.5.2/P2S-Optimisation-Setup.exe",
+                   "sha256":  "a85730764ca62fa600374b12329b7d6e4cdfa3ab1023f74dc5b73486af63dfc1",
+                   "taille":  5490363
                },
     "retire":  [
                    "2.2.0",
                    "2.3.0",
                    "2.5.0"
                ],
-    "sig":  "F3BKQjjJZcrQgFG/Z9MA9plpbxkiJVXQh0cyjBEtoukHxrJ6sL3BYzXBIltJYjBR0phHZ/gWL9bn/tglaLO/0WI1Dg/7sjtmBbkXTA+A8R5xsUto2IZumLf4NSwzUi+pNq2nI4RZdyBkX1PZh1cUz9vy4fnfUrAd11sxk0QoKxM0QFQqJNmRJ8IIZCsHOy3lBJHTlFrX4XwdlCH19gn+tJQQaMfnPoRcjB1KDO/FDEHC7Oa7f7i8LIvQoXPo+IV8VnuomEyaafixmlRmw+Q7Lgc5/JLAYoUjwAT/azn7o15qCWhz1cKacrhSyse9EarIlAQHD1xdR2yu+7WK2aGhdHXNdOWR1wU3WPwf+nnjwSk6gJ84eLxLa4mTLYP+9B9ay5jDhUjHFswUrNjw3qySKst2j075/sfW6iE95MBLceKPuELJy4AXn5APlSw38GHe7co2gZoXH0c0z9zsyAVv+rgcKXK2/lytyemBukZyr8ZfBeafg8RbNUSoL8IwSWbE",
-    "sig2":  "OhwTOHkhOIcBtnhf/+dGa7mFIhdOlGBC+b4wSQ1zfxpulN96zCbOPOQMc46WrXaXy6/a/ST/X92QoMwpwax0qAeO8sOfr0pzDZ5Lfkn8/LwmUdBfNqoq68a+jRDEXZT5zqpXxftdHXO4itRwk9+hMWNYq93HxKc1P2N31D/mQlfNUDBTLP4VFeVnur1hzxcTYb0zNQa2IOuC8doyzT8t6kGQMsXQ9zPjgMerU+wJSEMpykSA2aK1RmkbkeE/zEj2eb/uA4p4sQj79TJNKqIGUklbU4gewj251CKdzeXfV4hcZtxLd0xHN936/9yUTjTOMs03VWm6ewl4rCj6IAOK09pqovJEHHKfxsOomux5kmbHIrWToqdfndkEjQcK6ZoPknwOPnn5317ahAomYUhdKOU58ADK1BDm0z1UCP9Dl0LWPISO2IL3PIf9H2JTtreKF4QPDxJxCzuFqDZg1s6O9GsUfnOx1zZEg4An9B9z00Xn4SVeqobF5mpQgWOLshf/",
+    "sig":  "NmGZNvcP9huu5Bp1rwll3tylONzcZ9wuUB3xMqk0fGE2kqAPLnvWwCq8YWHZkkzZlOt2wac/3C4HAyMNvZVXhIHYbA46dPkAkK975N+AtAWnvDxVswQ8ARR3Ftxl+0LBmp9KV4RZcyJls3DV3T3bsr1ifsh0sKwvlEVjyvF1Qn1k35w+M8BeAc2PVe+2XJ2Yrt9khhxkW79dwFIHk1kCxgTGNYlB9VTmnRQ9Q7HMSJOtYWFe8SOnx6kUk8zKlrAiB/hHrKzDPBbiaOcqYyxjkuTophrf8IHp5JxxgRHI2FP+BHrJ2I5oixPrWWWGSoYB1RTAaadRpTkZ8i5wQZviYyRYy2aRvMRF0WKHCphjO+4AZgV4r6fQxJ9cT4w9o8kg8v23lQL19fY98MHEyM3ZaVbDO+HtwukblJMQZrkT+c+dRfeqX+dYZ9O0a0NjtuCA41DP3vyquAOi8maI/FQjkJDbehzm9vlT9GMR54QQfT7ysqk0LSuUdK3XoLUs/QJE",
+    "sig2":  "bLvatikc+iofnGAJgfltY0Rujarh03rPhqb2FLoz80AVUWD9q2FbaTaZ6EZUAEh3IQCnyzT3scckzZnsnsjCGnrGMRkF06nry2Gink1u7Zv1hyRLHKAuks9V1zrGqFDVgQH3Yq8fO+TYC8WkxNz+M733vUJjtjgPiwzvg17arQl7P4quXi8ljGZ/D8ZDOzNPONNNvvm17ifuS/pyxkI/dAG6selIt/w9uvVmRXG0TU/IB2gAQay40CsnK3WZnaABsDfzxbEDKM4AxRYkk5RFXc+4sQQSO4847iVk/8NZVvMxwnMg4uW30aXIkeWf8ZCEePWQVc2c5vGpOIikNOnamSndEEsbCj50pNexfK5UTNK/GlXludhu02HRsIgvPUt26Yp0kKX+TM95i7nXYxIKbCKDIa5PhnWOsVtHBTa0GL/F4CMG2nMhfanJAPwBmahFyqrNeXRQkogXrTpvjdxkVvNds0qujCI5KT5fAT0mjdAoW4DpQ+0Bq1KahchSZkct",
     "maintenance":  {
                         "on":  false,
                         "message":  "",
                         "depuis":  "",
-                        "sig":  "NE3wuQWXSZeFBtpvkHLR5uAnPgBmrxh662Uk8g+hT+7uL6Jv8DZ/OuTlXanyMiYzgE+ZSbbxEWMnpv+/Einufiftvdw7fu1STouiTO4bMKedkUWKO+wCRJbZ3m48V/u2HRWAG0pLFHkyhhb3lSWsn3BnF0WS97gMW6CEDLKg6jqlQHZCIjgZLBVtXvaOV/tN12GPNW35ZKb0ba3hrwtEPO0Xw0NqteyTsyy6BlboLFU34bV9ZNkhAx7RIuCkxUqXJgZrOS9fXHo9edgU09lenxWLbBPZflmydPR/xRkEuCSClF1TNOjmxLPgK0DpUTgHBNjrcKf1GNv9wRPMRfdtWTwnrb425JoeB1yg2iqC+MQfZ/TvBatRD0Hjj2Xwe9paIRK587DUKTa1g4BFIlqrXmBhaf3C6TPPp5euwGCQbtbNIu/lIP5WYSnDDxqgC0TTF7DIEzMBoG0ZfK9SLE0D+D2L6CJ41psdP7e5xDFII5G45d8c/TLO4VgrVtjT+Jw6"
+                        "sig":  "l3gwTa+PFpN157FlTg8lfLLlygdhCCW+hrD8ViOaY1zwYX0C5tAa7O5pxyo0VLnX9rHG7/9WA3G1YgziS27rJiDseX5SKEHqUff/7HodqsEhvtKTUt/SH7YlSx89NRjpuDGlc1RMertLpElOmzo4e/fiFhoSZCyA5CBWfXj80dbNLwCm+CnpH2c8KmTGX3u7tqYroZRNQAZxbupT7t0PBtemR9oMPvZur6PQ3mTviCiDe7J3chUfvSgX8kRpG7PlUB3LTWqYtK/ClbqYBm6mWbEH0ohpiydF26SXW0SE7/9LRMBdvTZG4vjJ76f6UMWzoXy7Ho/HqR3XSjDBTaGr6WwsoA4laF/I5zMElGGYHZbtZlVIo+Q0QllLwnXMBTTD5PeRS/0WCxajPfKUY5DsHEMFXxO2o2eXN09F4mM/1yM64xesymnYk+QXZuAjILEBa0DVxgV8/ILTV3C4iebMJYZBiVuyTJn507IAGa9zII9LTBz3TpsmPVawG9xpVp8P"
                     }
 }
